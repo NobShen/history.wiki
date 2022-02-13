@@ -1,3 +1,4 @@
+<a href="https://quangduc.com/a27856/thu-viet-lai-co-su-viet-nam"></a>
 Lịch sử Việt Nam từ thời Mê Linh liệt nữ trở về trước luôn là sự khơi gợi khám phá và thách thức cho bản thân tôi. Bằng những con đường không “chiêu thức” của một kẻ viễn kiến ngôi đền sử học, tôi đã tự tìm hiểu khoảng thời gian kia bằng dăm bài viết, có tham khảo một số sách vở và thư tịch cổ Việt Nam cũng như Trung Quốc. Khi hệ thống những bài viết này [1] hoàn thành, cũng là lúc nhận thức của tôi về thời bán sử Việt Nam bước qua một trang mới. Những nhầm lẫn và mâu thuẫn lộ liễu sẽ được thanh lọc, mạch sử đơn lẻ được tổng hợp lại để thành trang viết mới dài hơi hơn, cụ thể hơn. 
 
 ### Tóm tắt nghiên cứu:
