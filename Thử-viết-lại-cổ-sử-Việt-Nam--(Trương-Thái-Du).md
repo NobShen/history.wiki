@@ -1,5 +1,5 @@
-<a href="https://quangduc.com/a27856/thu-viet-lai-co-su-viet-nam"></a>
-Lịch sử Việt Nam từ thời Mê Linh liệt nữ trở về trước luôn là sự khơi gợi khám phá và thách thức cho bản thân tôi. Bằng những con đường không “chiêu thức” của một kẻ viễn kiến ngôi đền sử học, tôi đã tự tìm hiểu khoảng thời gian kia bằng dăm bài viết, có tham khảo một số sách vở và thư tịch cổ Việt Nam cũng như Trung Quốc. Khi hệ thống những bài viết này [1] hoàn thành, cũng là lúc nhận thức của tôi về thời bán sử Việt Nam bước qua một trang mới. Những nhầm lẫn và mâu thuẫn lộ liễu sẽ được thanh lọc, mạch sử đơn lẻ được tổng hợp lại để thành trang viết mới dài hơi hơn, cụ thể hơn. 
+<a href="https://quangduc.com/a27856/thu-viet-lai-co-su-viet-nam">Thử Viết Lại Cổ Sử Việt Nam</a>
+<p>Lịch sử Việt Nam từ thời Mê Linh liệt nữ trở về trước luôn là sự khơi gợi khám phá và thách thức cho bản thân tôi. Bằng những con đường không “chiêu thức” của một kẻ viễn kiến ngôi đền sử học, tôi đã tự tìm hiểu khoảng thời gian kia bằng dăm bài viết, có tham khảo một số sách vở và thư tịch cổ Việt Nam cũng như Trung Quốc. Khi hệ thống những bài viết này [1] hoàn thành, cũng là lúc nhận thức của tôi về thời bán sử Việt Nam bước qua một trang mới. Những nhầm lẫn và mâu thuẫn lộ liễu sẽ được thanh lọc, mạch sử đơn lẻ được tổng hợp lại để thành trang viết mới dài hơi hơn, cụ thể hơn. 
 
 ### Tóm tắt nghiên cứu:
 
@@ -101,7 +101,7 @@ Nếu nói mọi người đều lầm hết sẽ rất tùy tiện. Thỉnh tho
 Có thể có một cách giải thích khác cho vấn đề này. Người Trung Quốc không lầm, họ cố ý tung hỏa mù và diễn dịch sai lạc ý nghĩa của từ Giao Chỉ. Đây là phương diện học thuật trong tổng thể âm mưu thực dân của đế quốc Hán. Ngay cả ngôn ngữ họ cũng không chừa, bằng chứng là họ dùng chữ Việt bộ Tẩu cho quốc danh nước Việt, còn tộc danh của người Quảng Đông lại là chữ Việt bộ Mễ dù người bản địa cổ xưa ở Lưỡng Quảng và Việt Nam đều là người Lạc Việt. Chính sách phân hóa, chia nhỏ các dân tộc thuộc địa để trị luôn là con bài thâm hiểm của tất cả các đế quốc từ Á sang Âu, xuyên suốt xưa nay. Trong bối cảnh ấy mới thấy tầm vóc những cá nhân kiệt xuất của dân tộc Việt Nam như Lý Thường Kiệt, Nguyễn Huệ, Nguyễn Ánh… Trái lại, ngành sử học non yếu của Việt Nam nên có những việc làm cần thiết tự xét lại mình.
 ____________________________________________________
  
-Cội nguồn dân tộc Việt Nam
+### Cội nguồn dân tộc Việt Nam
 
 1. Lý thuyết địa đàng Phi châu và những cuộc di dân
 
@@ -189,7 +189,7 @@ Sau cả thế kỷ ổn định và phát triển trong nước, xã hội Hán
 Có lẽ âm mưu xâm lăng bắt đầu với Nhâm Diên và Tích Quang đã được Quang Vũ Đế cân nhắc. Năm 34 Tô Định nhậm chức Thái thú quận Giao Chỉ rồi áp dụng chế độ kềm kẹp hầu mong biến mảnh đất Âu Lạc (thuộc quận Giao Chỉ ảo hôm nào) thành miếng bánh ngon trên bàn tiệc thực dân. Dưới sức ép ấy, nhân dân đồng bằng sông Hồng đã nổi dậy. Mê Linh liệt nữ thất bại trước Mã Viện chính thức biến Giao Chỉ và Cửu Chân thành quận huyện trực trị và xác thực của nhà Hán, mở đầu kỷ nguyên 800 năm nô lệ cay đắng trên mảnh đất tiền Việt Nam. Cách tính thời gian bắc thuộc của tôi là có căn cứ, vì có bớt ra vài đoạn gián cách người Việt giành được độc lập như thời Lý Nam Đế và Khúc Thừa Dụ.
 ____________________________________________________
  
-Đôi nét văn hóa
+### Đôi nét văn hóa
 
 1. Từ Kinh Dịch đến chữ viết của tổ tiên người Việt Nam
 
@@ -221,9 +221,11 @@ Biển cả và tự do: Lạc Long Quân là con rồng của biển cả. Ông
 Khuất Nguyên sinh năm 343 TCN và mất năm 278 TCN. Ông bắt đầu làm quan khi mới 21 tuổi, dưới ngai vàng của Sở Hoài Vương. Vì chủ trương chính trị của Khuất Nguyên không được tôn trọng, cộng thêm dèm pha, Hoài Vương cách chức ông. Nghe lời bọn xiểm nịnh, Hoài Vương bại vong dưới đao kiếm nước Tần. Con cả Hoài Vương là Khoảnh Tương Vương lên ngôi lại tiếp tục tin nịnh thần, bắt Khuất Nguyên lưu đày xuống Giang Nam (khu vực Động Đình Hồ). Ông giải thích chuỗi sự kiện này như sau: “Tất cả đời đều nhơ đục, chỉ một mình ta trong, tất cả mọi người đều say, riêng một mình ta tỉnh, cho nên ta bị đuổi”.
 
 Sử Ký Tư Mã Thiên viết (thực ra đoạn này của Hoài Nam Vương Lưu An, Tư Mã Thiên dẫn lại): “Ly Tao là nỗi buồn trong chia ly… Thơ Quốc Phong mê sắc mà không dâm, thơ Tiểu Nhã oán trách mà không loạn. Ly Tao thực là gồm được cả hai… Văn ông (Khuất Nguyên) ngắn gọn, kín đáo, chí ông trong sạch, nết ông thanh cao; tuy nói những điều vụn vặt, nhưng ý nghĩa rất rộng; việc nhắc đến tuy gần nhưng nghĩa thì xa… Thật là ở bùn mà trong trắng chẳng lây đen”.
-Khởi dư thân chi đạn ương hề
-Khủng hoảng dư chi bại tích [16]
 
+> ```java
+>Khởi dư thân chi đạn ương hề
+>Khủng hoảng dư chi bại tích [16]
+>
 Ly Tao là đỉnh cao, là cảm hứng và xuất phát điểm của Sở Từ. Xét trên quan niệm mới về tính đa nguồn gốc của văn minh Trung Hoa thì ảnh hưởng của Kinh Thi đến Sở Từ chính là giao lưu văn hóa. Kinh Thi khởi đi từ thơ hai chữ khắc trên giáp cốt văn đời Thương, đến thời Chiến Quốc nó hòa cùng Sở Từ và chảy qua ngũ ngôn Kiến An (Hậu Hán) rồi xuôi thời gian làm thành dòng Đường thi trác việt. Những bài Sở Từ có thể hát lên dần chuyển hóa thành Nhạc Phủ (đầu Hán), còn nhiều tác phẩm vận điệu trúc trắc là trực tổ của lối văn Phú Tụng đời sau. Trên tổng thể, Sở Từ mang bản sắc rất riêng của nước Sở (đứa con sinh ra bởi văn minh Hoa Hạ và Thần Nông). Đặt Sở Từ vào cội rễ văn minh Thần Nông (mẹ đẻ của Lạc Việt) mới thấy hết sự vĩ đại và bất hủ của Ly Tao và tác giả Khuất Nguyên.
 
 Đọc Khuất Nguyên Liệt Truyện trong Sử Ký tôi thấy Tư Mã Thiên có sự đồng cảm thân phận cao độ với Khuất Nguyên. Song, vượt lên giao cảm cá nhân, sự nghiệp của Khuất Nguyên là tiếng nói của cả một nền văn minh độc lập, đau đớn nhìn chính mình đang vật vã trong làn sóng đồng hóa thô bạo bằng can qua. Là tinh hoa của văn minh Sở, Sở Từ đã có những đóng góp cực kỳ lớn lao cho văn minh Trung Hoa. Nghiên cứu thật kỹ Sở Từ, gạn lọc pha tạp và ảnh hưởng, tôi tin rằng người Việt Nam hiện đại sẽ bàng hoàng nhận ra ánh sáng huy hoàng bất diệt của văn minh Văn Lang hôm nào.
@@ -273,7 +275,7 @@ Gần đây hơn người Việt Nam có Trịnh Công Sơn tài hoa. Gần nử
 
 Đầu thế kỷ 21, tác giả Nguyễn Hữu Liêm đã tả thực thao thức và chiêm nghiệm cá nhân bằng đoản văn “Cái âm điệu tủi thân bi đát”, [20] vô tình như thác xoáy vào tình cảm của cộng đồng Việt Nam lưu vong khắp thế giới. Phản ứng trỗi dậy ồn ào, tưởng như không đến nỗi thế, cũng chỉ vì mạch ngầm ai oán tha phương bị đụng chạm, vì lời nhận xét thuần lý của một triết gia chứ không phải một hồn thi sĩ: “Từ Kiều qua nhạc Chàm, qua nhạc Huế, qua vọng cổ, qua nhạc bolero đã làm cho miền Nam ngồi xuống vỉa hè, che mặt và lau nuớc mắt. Cái quần chúng lau nước mắt này bị lưu đày qua đất mới và tiếp tục uống nước dừa tang thương bằng âm nhạc”.
 
-D. Kết luận
+### Kết luận
 
 Dù bỏ qua yếu tố chính trị, đa số sử gia Việt – Trung cả ngàn năm qua vẫn luôn máy móc gắn chặt từ Giao Chỉ với Quận Giao Chỉ, như một địa danh luôn cố định tại đồng bằng sông Hồng. Họ sơ sót tính thời đại của sách Thượng Thư và quên mất bài thơ “Nam quốc sơn hà”. Nhiều khi họ còn nghĩ Việt Thường quốc thuộc vùng trung bộ Việt Nam hôm nay. Bản thân sự khập khiễng và thiếu thống nhất trong các nghiên cứu thuần văn bản kia đã ít nhiều chỉ ra lỗ hổng trong phương pháp tiếp cận cổ thư.
 
